@@ -39,3 +39,7 @@
 [submodule ".github/actions/github-action-push-to-another-repository"]
 	path = .github/actions/github-action-push-to-another-repository
 	url = https://github.com/cpina/github-action-push-to-another-repository
+[submodule "vendor/sviewer"]
+	path = vendor/sviewer
+	url = https://github.com/geobretagne/sviewer.git
+	branch = 6.1-superset
