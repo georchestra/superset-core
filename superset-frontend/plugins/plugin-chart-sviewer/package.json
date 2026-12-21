@@ -1,0 +1,15 @@
+{
+  "name": "superset-plugin-chart-sviewer",
+  "version": "0.2.0",
+  "description": "sViewer map chart for Apache Superset 6.1+, built from source.",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "main": "src/entries/package.ts",
+  "module": "src/entries/package.ts",
+  "peerDependencies": {
+    "@superset-ui/chart-controls": "*",
+    "@superset-ui/core": "*",
+    "react": "*",
+    "react-dom": "*"
+  }
+}
